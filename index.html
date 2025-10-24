@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HandSpeak LESSA - Traductor de Gestos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.3em;
+            opacity: 0.95;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .download-section {
+            background: white;
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .download-section h2 {
+            font-size: 2.5em;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .download-section p {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.3em;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            transition: all 0.3s ease;
+            margin: 10px;
+        }
+
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+        }
+
+        .requirements {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 50px 0;
+        }
+
+        .requirements h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .requirements ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .requirements li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .requirements li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+            opacity: 0.9;
+        }
+
+        .screenshots {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 50px 0;
+        }
+
+        .screenshot {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .screenshot img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .version-badge {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤟 HandSpeak LESSA</h1>
+            <p>Traductor de Gestos Moderno para Windows</p>
+            <span class="version-badge">Versión 1.0</span>
+        </header>
+
+        <div class="download-section">
+            <h2>📥 Descargar Ahora</h2>
+            <p>Versión portable completa de HandSpeak LESSA para Windows</p>
+            <a href="https://drive.google.com/uc?export=download&id=TU_ID_AQUI" class="download-btn" download>
+                ⬇️ Descargar HandSpeak Portable
+            </a>
+            <p style="margin-top: 20px; font-size: 0.9em; color: #999;">
+                Tamaño: ~131 MB | Windows 10/11 | Sin instalación requerida
+            </p>
+            <p style="margin-top: 10px; font-size: 0.85em; color: #bbb;">
+                💡 Instrucciones: Descarga el ZIP, extráelo y ejecuta "Iniciar HandSpeak.bat"
+            </p>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>🎨 Interfaz Moderna</h3>
+                <p>Diseño elegante y minimalista con CustomTkinter. Interfaz intuitiva y profesional que hace que aprender lenguaje de señas sea fácil y agradable.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🌓 Modo Claro/Oscuro</h3>
+                <p>Cambia entre modo claro y oscuro con un solo clic. Todos los elementos visuales se adaptan coherentemente para una experiencia cómoda a cualquier hora del día.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>👋 Gestos Completos</h3>
+                <p>Incluye saludos básicos, días de la semana y el abecedario completo. Todo dividido en secciones fáciles de navegar para practicar eficientemente.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚡ Tiempo Real</h3>
+                <p>Reconocimiento instantáneo de gestos usando Mediapipe y OpenCV. Detección precisa con filtrado temporal para reducir errores.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🚀 Sin Instalación</h3>
+                <p>El instalador incluye todas las dependencias necesarias. No necesitas tener Python instalado. Simplemente ejecuta el instalador y comienza a usar.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📱 Fácil de Usar</h3>
+                <p>Menú lateral intuitivo con acceso rápido a todas las funciones. Indicadores visuales claros y guías en tiempo real para ayudarte a aprender.</p>
+            </div>
+        </div>
+
+        <div class="requirements">
+            <h2>📋 Requisitos del Sistema</h2>
+            <ul>
+                <li>Windows 10 o Windows 11</li>
+                <li>Cámara web conectada</li>
+                <li>Espacio en disco: 150 MB</li>
+                <li>RAM: 2 GB mínimo (4 GB recomendado)</li>
+                <li>Procesador: Intel Core i3 o equivalente</li>
+            </ul>
+        </div>
+
+        <div class="requirements">
+            <h2>🎯 Características Incluidas</h2>
+            <ul>
+                <li>Saludos Básicos: BUENOS, DIAS, TARDES, NOCHES</li>
+                <li>Días de la Semana: LUNES a DOMINGO</li>
+                <li>Abecedario Completo: A-Z dividido en secciones</li>
+                <li>Detección de manos derecha e izquierda</li>
+                <li>Visualización de landmarks en tiempo real</li>
+                <li>Filtrado temporal inteligente</li>
+                <li>Diseño responsive y adaptable</li>
+            </ul>
+        </div>
+
+        <div class="requirements">
+            <h2>💡 Consejos para Mejor Uso</h2>
+            <ul>
+                <li>Mantén la mano bien iluminada frente a la cámara</li>
+                <li>Asegúrate de que toda la mano sea visible</li>
+                <li>Mantén el gesto estable durante al menos 1 segundo</li>
+                <li>La aplicación usa un sistema de cooldown para evitar detecciones múltiples</li>
+                <li>Usa el modo oscuro para reducir fatiga visual</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>HandSpeak LESSA - Versión Moderna</p>
+            <p>© 2025 - Traductor de Gestos con IA</p>
+            <p style="margin-top: 20px; font-size: 0.9em;">
+                Creado con ❤️ usando CustomTkinter, Mediapipe y OpenCV
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
